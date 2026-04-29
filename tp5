@@ -1,0 +1,87 @@
+/* Table PERSONNE
+================ */
+insert into PERSONNE VALUES (01, 'Kidmane', 'Nicole');
+insert into PERSONNE VALUES (02, 'Bettany', 'Paul');
+insert into PERSONNE VALUES (03, 'Watson', 'Emily');
+insert into PERSONNE VALUES (04, 'Skarsgard', 'Stellan');
+insert into PERSONNE VALUES (05, 'Travolta', 'John');
+insert into PERSONNE VALUES (06, 'Jackson', 'Samuel');
+insert into PERSONNE VALUES (07, 'Willis', 'Bruce');
+insert into PERSONNE VALUES (08, 'Irons', 'Jeremy');
+insert into PERSONNE VALUES (09, 'Spader', 'James');
+insert into PERSONNE VALUES (10, 'Hunter', 'Holly');
+insert into PERSONNE VALUES (11, 'Arquette', 'Rosanna');
+insert into PERSONNE VALUES (12, 'Wayne', 'John');
+insert into PERSONNE VALUES (13, 'Von', 'Trier');
+insert into PERSONNE VALUES (14, 'Tarantino', 'Quentin');
+insert into PERSONNE VALUES (15, 'Cronenberg', 'David');
+insert into PERSONNE VALUES (16, 'Mazursky', 'Paul');
+insert into PERSONNE VALUES (17, 'Jones', 'Grace');
+insert into PERSONNE VALUES (18, 'Glen', 'John');
+insert into PERSONNE VALUES (19, 'Eastwood', 'Clint');
+insert into PERSONNE VALUES (20, 'Spacey', 'Kevin');
+insert into PERSONNE VALUES (21, 'Menves', 'Sam');
+insert into PERSONNE VALUES (22, 'Jolie', 'Angelina');
+
+/* Table FILM
+================ */
+insert into FILM VALUES (01, 15, 'Crash', 'Drame', 1996);
+insert into FILM VALUES (02, 15, 'Faux-Senblants', 'Epouvante', 1988);
+insert into FILM VALUES (03, 14, 'Pulp Fiction', 'Policier', 1994);
+insert into FILM VALUES (04, 13, 'Breaking the waves', 'Drame', 1996);
+insert into FILM VALUES (05, 13, 'Dogville', 'Drame', 2002);
+insert into FILM VALUES (06, 12, 'Almo', 'Western', 1960);
+insert into FILM VALUES (07, 18, 'Dangereusement vtre', 'Espionnage', 1985);
+insert into FILM VALUES (08, 19, 'Chasseur blanc coeur noir', 'Drame', 1989);
+insert into FILM VALUES (10, 21, 'American Beauty', 'Drame', 1999);
+
+/* Table JOUER
+================ */
+insert into JOUER VALUES (01, 05, 'Grace');
+insert into JOUER VALUES (02, 05, 'Tom Edison');
+insert into JOUER VALUES (03, 04, 'Bess');
+insert into JOUER VALUES (04, 04, 'Jan');
+insert into JOUER VALUES (05, 03, 'Vincent Vega');
+insert into JOUER VALUES (06, 03, 'Jules Winnfield');
+insert into JOUER VALUES (07, 03, 'Butch Coolidge');
+insert into JOUER VALUES (08, 02, 'Beverly & Elliot');
+insert into JOUER VALUES (09, 01, 'James Ballard');
+insert into JOUER VALUES (10, 01, 'Helen Remington');
+insert into JOUER VALUES (11, 01, 'Gabrielle');
+insert into JOUER VALUES (04, 05, 'Chuck');
+insert into JOUER VALUES (16, 07, 'May Day');
+insert into JOUER VALUES (19, 08, 'John Wilson');
+insert into JOUER VALUES (20, 10, 'Lester Burnham');
+
+/* Table PROJECTION
+================ */
+insert into PROJECTION VALUES (02, 05, '2002-05-01');
+insert into PROJECTION VALUES (02, 05, '2002-05-02');
+insert into PROJECTION VALUES (02, 05, '2002-05-03');
+insert into PROJECTION VALUES (02, 04, '1996-12-02');
+insert into PROJECTION VALUES (01, 01, '1996-05-07');
+insert into PROJECTION VALUES (02, 07, '1985-05-09');
+insert into PROJECTION VALUES (01, 04, '1996-08-02');
+insert into PROJECTION VALUES (04, 03, '1994-04-08');
+insert into PROJECTION VALUES (03, 06, '1990-12-02');
+insert into PROJECTION VALUES (02, 02, '1990-12-08');
+insert into PROJECTION VALUES (03, 03, '1994-11-05');
+insert into PROJECTION VALUES (04, 03, '1994-11-06');
+insert into PROJECTION VALUES (01, 06, '1980-07-05');
+insert into PROJECTION VALUES (02, 04, '1996-09-02');
+insert into PROJECTION VALUES (04, 06, '2002-08-01');
+insert into PROJECTION VALUES (03, 06, '1960-11-09');
+insert into PROJECTION VALUES (01, 02, '1988-03-12');
+insert into PROJECTION VALUES (02, 08, '1989-02-01');
+insert into PROJECTION VALUES (02, 01, '1997-05-11');
+insert into PROJECTION VALUES (02, 03, '1994-07-05');
+insert into PROJECTION VALUES (02, 06, '2002-08-01');
+insert into PROJECTION VALUES (01, 03, '1994-03-02');
+insert into PROJECTION VALUES (02, 10, '2000-10-03');
+
+/* Table CINEMA
+================ */
+insert into CINEMA VALUES (02, 'le Fontenelle', '78160 Marly');
+insert into CINEMA VALUES (01, 'le Renoir', '13100 Aix');
+insert into CINEMA VALUES (03, 'Gaumont Wilson', '31000 Toulouse');
+insert into CINEMA VALUES (04, 'Espace Cin�', '93800 Epinay');
